@@ -1,0 +1,6 @@
+{
+  "name": "monei.",
+  "description": "Tu dinero, un poquito más en orden. Finanzas personales inteligentes, suaves y sin culpas junto a Monei Ramen.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
